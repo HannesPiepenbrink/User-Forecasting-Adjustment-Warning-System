@@ -29,3 +29,5 @@ Test Data: 2024
 
 **Data availability and confidentiality**
 This project was developed in an industrial context using proprietary operational data provided by Hapag-Lloyd AG. Due to confidentiality requirements, the original datasets, data-derived visualizations and experimental results can not be shared publically.
+
+XAI part was presented and published at IEEE ITSC 2026. A pre-print can be found here: https://doi.org/10.15480/882.20304
