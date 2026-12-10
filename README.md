@@ -23,7 +23,7 @@ Integration of predictive analytics into the human forecast adjustment process, 
 Identification of **30% of harmful forecast adjustments with a precision of 90%** before their implementation, demonstrating the potential of machine learning-based warning systems to improve human-in-the-loop forecasting.
 
 **Economic impact:**<br>
-Using cost estimations from business experts, an estimated 3.8 million US dollars could be saved annually by preventing harmful forecast adjustments, tested on 2024 data.
+Using cost estimations from business experts, an estimated **3.8 million US dollars annually** could be saved by preventing harmful forecast adjustments, tested on 2024 data.
 
 **Scientific dissemination:**<br>
 Research findings presented at the 2026 IEEE International Conference on Intelligent Transportation Systems (ITSC). A pre-print can be found here: https://doi.org/10.15480/882.20304
