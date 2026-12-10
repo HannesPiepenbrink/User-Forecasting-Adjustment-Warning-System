@@ -1,5 +1,5 @@
 # User-Forecasting-Adjustment-Warning-System
-An initial study to understand human interventions to automatic container demand forecasts using XAI turned into a prediction model to identify harmful adjustments before implementation. The conceptual warning system and estimated cost reduction calculation are shown in the attached files.
+An initial study to understand human interventions to automatic container demand forecasts using XAI turned into a prediction model to identify harmful adjustments before implementation. The conceptual warning system and estimated cost reduction calculation are shown in the attached files. In collaboration with Hapag-Lloyd AG.
 
 
 ## Project Description
