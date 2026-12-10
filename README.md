@@ -1,5 +1,5 @@
 # User-Forecasting-Adjustment-Warning-System
-Data-driven decision support for identifying potentially problematic manual forecast adjustments.
+An initial study to understand human interventions to automatic container demand forecasts using XAI turned into a prediction model to identify harmful adjustments before implementation. The conceptual warning system and estimated cost reduction calculation are shown in the attached files.
 
 
 ## Project Description
@@ -36,4 +36,4 @@ Validation Data: last 30 weeks of 2023
 Test Data: 2024
 
 **Data availability and confidentiality**<br>
-This project was developed in an industrial context using proprietary operational data provided by Hapag-Lloyd AG. Due to confidentiality requirements, the original datasets, data-derived visualizations and experimental results can not be shared publically.
+This project was developed in an industrial context using proprietary operational data provided by Hapag-Lloyd AG. Due to confidentiality requirements, the original datasets, data-derived visualizations and experimental results can not be shared publicly.
