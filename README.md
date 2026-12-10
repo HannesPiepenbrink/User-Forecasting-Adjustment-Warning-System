@@ -4,7 +4,7 @@ Data-driven decision support for identifying potentially problematic manual fore
 
 ## Project Description
 
-**Context:** 
+**Context:** \n
 Operational demand forecasts for empty container repositioning (ECR) are frequently subject to manual adjustments by human decision-makers. While these adjustments can incorporate additional domain knowledge, they can also negatively affect forecasting accuracy.
 
 **Objective:** 
