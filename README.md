@@ -4,35 +4,35 @@ Data-driven decision support for identifying potentially problematic manual fore
 
 ## Project Description
 
-**Context:** \n
+**Context:**<br>
 Operational demand forecasts for empty container repositioning (ECR) are frequently subject to manual adjustments by human decision-makers. While these adjustments can incorporate additional domain knowledge, they can also negatively affect forecasting accuracy.
 
-**Objective:** 
+**Objective:**<br>
 Develop a warning system that identifies potentially harmful manual forecast adjustments before their implementation, supporting human decision-making and improving forecast reliability.
 
-**Methodological approach:** 
+**Methodological approach:**<br>
 Development and evaluation of machine learning-based classification models to distinguish beneficial from harmful forecast adjustments using nested temporal cross-validation and GBDTs.
 
-**Risk-oriented optimization:** 
+**Risk-oriented optimization:**<br>
 Prioritization of high classification precision to minimize unnecessary warnings and maintain user confidence in the system.
 
-**Decision support:** 
+**Decision support:**<br>
 Integration of predictive analytics into the human forecast adjustment process, enabling users to reconsider potentially harmful adjustments before implementation while retaining decision-making authority.
 
-**Warning reliability:** 
+**Warning reliability:**<br>
 Identification of **30% of harmful forecast adjustments with a precision of 90%** before their implementation, demonstrating the potential of machine learning-based warning systems to improve human-in-the-loop forecasting.
 
-**Economic impact:** 
+**Economic impact:**<br>
 
-**Scientific dissemination:** 
+**Scientific dissemination:**<br>
 Research findings presented at the 2026 IEEE International Conference on Intelligent Transportation Systems (ITSC). A pre-print can be found here: https://doi.org/10.15480/882.20304
 
 
 
-**Data description**
+**Data description**<br>
 Training Data: 2021-2023, six different global regions, ~200 transport relations
 Validation Data: last 30 weeks of 2023
 Test Data: 2024
 
-**Data availability and confidentiality**
+**Data availability and confidentiality**<br>
 This project was developed in an industrial context using proprietary operational data provided by Hapag-Lloyd AG. Due to confidentiality requirements, the original datasets, data-derived visualizations and experimental results can not be shared publically.
